@@ -1,0 +1,1 @@
+# Job Application Bug Fixes ✅&#10;&#10;- [x] DataContext.jsx: Added appliedJobIds Set, jobId linking&#10;- [x] StudentMainDashboard: Filter applied jobs, add jobId&#10;- [x] StudentJobsPage: Global appliedJobIds filter/disable&#10;- [x] EmployerDashboard: Applications show matched job title&#10;&#10;Test: Apply → job hides from lists, appears in employer view.
